@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">TechStore</string>
+    <string name="titulo">Catálogo TechStore</string>
+    <string name="categorias">Categorías</string>
+    <string name="todos">Todos</string>
+    <string name="laptops">Laptops</string>
+    <string name="audio">Audio</string>
+    <string name="moviles">Móviles</string>
+    <string name="accesorios">Accesorios</string>
+    <string name="nuevo_producto">Nuevo producto</string>
+    <string name="nombre">Nombre del producto</string>
+    <string name="sku">Identificador / SKU</string>
+    <string name="precio">Precio</string>
+    <string name="cantidad">Cantidad</string>
+    <string name="categoria">Categoría</string>
+    <string name="agregar">Agregar al catálogo</string>
+    <string name="inventario">Inventario disponible</string>
+    <string name="limpiar">Limpiar formulario</string>
+    <string name="producto_agregado">Producto agregado correctamente</string>
+    <string name="formulario_limpio">Formulario limpiado</string>
+    <string name="campos_vacios">Completa todos los campos</string>
+    <string name="datos_invalidos">Verifica el precio y la cantidad</string>
+    <string name="informacion">TechStore - Unidad 2</string>
+    <string name="menu">Menú</string>
+    <string name="eliminar">Eliminar producto</string>
+    <string name="producto_eliminado">Producto eliminado</string>
+    <string name="imagen_producto">Imagen del producto</string>
+    <string name="detalle_producto">SKU: %1$s | $%2$s | Stock: %3$s</string>
+    <string name="sin_productos">No hay productos disponibles</string>
+</resources>

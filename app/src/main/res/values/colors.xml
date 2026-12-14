@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="azul_principal">#193961</color>
+    <color name="verde_agregar">#078B7D</color>
+    <color name="rojo_limpiar">#DC2626</color>
+    <color name="fondo_app">#F3F7FA</color>
+    <color name="blanco">#FFFFFF</color>
+    <color name="texto_principal">#24354A</color>
+    <color name="gris_claro">#E0E7EF</color>
+    <color name="borde">#D2DBE4</color>
+</resources>
